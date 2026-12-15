@@ -1,6 +1,17 @@
 .imagem-paralelogramo {
-  object-fit: cover;
   clip-path: polygon(25% 0%, 100% 0%, 75% 100%, 0% 100%);
+  overflow: hidden;
+  display: inline-block;
+}
+
+.imagem-paralelogramo img {
+  object-fit: cover;
+  display: block;
+  transition: transform 0.3s ease;
+}
+
+.imagem-paralelogramo:hover img {
+  transform: scale(1.05);
 }
 
 .introducao {

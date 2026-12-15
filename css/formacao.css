@@ -26,7 +26,7 @@
 
 .formacao .subtitulo {
   color: #000;
-  max-width: 5ch;
+  max-width: 4ch;
 }
 
 .formacao-texto {
@@ -123,6 +123,20 @@
   margin-bottom: 20px;
 }
 
+.formacao-extra li a {
+  text-decoration: none;
+  color: inherit;
+  display: inline-flex;
+  transition: all 0.25s ease;
+}
+
+@media (hover: hover) {
+  .formacao-extra li a:hover {
+    transform: translateY(-2px);
+    color: #b6f829;
+  }
+}
+
 .formacao-extra span {
   color: #8f8f8f;
 }
@@ -150,5 +164,18 @@
   .formacao-extra h3::before {
     position: initial;
     margin-bottom: 10px;
+  }
+
+  .formacao-extra li a {
+    padding: 4px 0;
+    transition:
+      transform 0.1s ease,
+      color 0.1s ease;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  .formacao-extra li a:active {
+    color: #b6f829;
+    transform: scale(0.96);
   }
 }
