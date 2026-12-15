@@ -1,0 +1,101 @@
+.footer {
+  background-color: #000;
+}
+
+.footer-container {
+  max-width: 1200px;
+  padding: 120px 20px 60px 20px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 100px;
+  align-items: start;
+}
+
+.footer-texto {
+  font-size: 1.5rem;
+  line-height: 1.33;
+  color: #ccc;
+}
+
+.footer-contato li {
+  font-weight: bold;
+  font-size: 2.25rem;
+  line-height: 1.1;
+  color: #fff;
+  margin-bottom: 30px;
+}
+
+.footer-contato li > a {
+  display: inline-block;
+  color: #fff;
+  text-decoration: none;
+  transition: all 0.25s ease;
+}
+
+.footer-contato-links {
+  display: flex;
+  gap: 15px;
+}
+
+.footer-contato-links li {
+  display: inline-flex;
+}
+
+.footer-contato-links li a {
+  display: inline-flex;
+}
+
+.footer-copy {
+  grid-column: 1 / -1;
+  font-size: 1.125rem;
+  color: #8f8f8f;
+}
+
+.footer-contato > li > a,
+.footer-contato-links li a {
+}
+
+@media (hover: hover) {
+  .footer-contato-links li a {
+    transition: all 0.25s ease;
+  }
+
+  .footer-contato > li > a:hover {
+    color: #b6f829;
+    transform: translateY(-3px);
+  }
+
+  .footer-contato-links li a:hover {
+    transform: translateY(-5px);
+    color: #b6f829;
+  }
+}
+
+.footer-contato > li > a:active,
+.footer-contato-links li a:active {
+  color: #b6f829;
+  transition:
+    transform 0.1s ease,
+    color 0.1s ease;
+  transform: scale(0.96);
+}
+
+@media (max-width: 950px) {
+  .footer-container {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .footer-contato li {
+    font-size: 1.5rem;
+  }
+
+  .footer-contato-links {
+    gap: 0px;
+  }
+
+  .footer-contato-links li a {
+    padding: 8px;
+  }
+}
