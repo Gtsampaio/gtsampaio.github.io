@@ -38,3 +38,16 @@ window.addEventListener(
   },
   { passive: true },
 );
+
+document.querySelectorAll("a").forEach((link) => {
+  link.addEventListener("click", function (e) {
+    const destino = this.getAttribute("href");
+
+    if (destino && !destino.startsWith("#") && !destino.startsWith("http")) {
+      e.preventDefault();
+      setTimeout(() => {
+        window.location.href = destino;
+      }, 100);
+    }
+  });
+});
